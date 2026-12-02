@@ -102,7 +102,6 @@ I enjoy working on complex projects that combine clean architecture with great u
   <a href="https://instagram.com/boyalonetechs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-1d67bc?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@boyalonetechs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/TikTok-1d67bc?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://www.youtube.com/@boyalonetechs" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-1d67bc?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://boyalonetechs.onrender.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-1d67bc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:boyalonetechs@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-1d67bc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 <p align="center"><i> From <a href="https://github.com/boyalonetechs">boyalonetechs</a></i></p>
